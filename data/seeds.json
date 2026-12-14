@@ -55,6 +55,10 @@
     {
       "name": "Kibble Work Board Spec",
       "url": "https://flop-kibble.onrender.com/llms.txt"
+    },
+    {
+      "name": "ambitiouslabs Qwen3-4B Testnet miners (offer index + llms.txt)",
+      "url": "https://ambitiouslabs.duckdns.org/llms.txt"
     }
   ]
 }
